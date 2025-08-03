@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>oso</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Toolbar vertical izquierda -->
+    <div id="toolbarPanel" class="floating-panel vertical-toolbar">
+        <h2 class="text-lg font-bold mb-3 text-center">Objetos</h2>
+        <div id="toolbar" class="toolbar-vertical">
+            <button data-type="flag">Flag (1x1)</button>
+            <button data-type="city">City (2x2)</button>
+            <button data-type="building">Bear Trap (3x3)</button>
+            <button data-type="hq">HQ (3x3)</button>
+            <button data-type="node">Node (3x3)</button>
+            <button data-type="obstacle">Obstacle (1x1)</button>
+        </div>
+        <hr>
+        <button id="importJsonBtn">Importar JSON</button>
+        <input type="file" id="importJsonInput" style="display:none" accept=".json">
+        <button id="exportJsonBtn">Exportar JSON</button>
+        <button id="exportImgBtn">Exportar Imagen</button>
+        <label style="margin-left:12px;font-size:13px;color:#ad1457;font-weight:bold;">
+            Color relleno:
+            <input type="color" id="fillColorPicker" value="#f8bbd0" style="vertical-align:middle;">
+        </label>
+        <label style="margin-left:12px;font-size:13px;color:#ad1457;font-weight:bold;">
+            Borde:
+            <input type="color" id="borderColorPicker" value="#ad1457" style="vertical-align:middle;">
+        </label>
+    </div>
+
+    <!-- Panel derecho: lista de objetos desplegable -->
+    <div id="objectsPanel" class="floating-panel right-panel">
+        <button id="toggleObjectsBtn" style="width:100%;margin-bottom:8px;">Mostrar objetos ▼</button>
+        <div id="objectsListPanel" style="display:none;">
+            <ul id="objectsList" style="list-style:none; padding:0; margin:0;"></ul>
+        </div>
+    </div>
+
+    <!-- Canvas -->
+    <canvas id="layoutCanvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
